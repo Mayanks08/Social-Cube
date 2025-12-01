@@ -27,7 +27,7 @@ export async function signup(req,res){
          const randomAvatar = `https://avatar.iran.liara.run/public/${idx}.png`; //generate the randome avatar
 
       
-        const newUser = new User.create({
+        const newUser = await User.create({
             fullName,
             email,
             password,
